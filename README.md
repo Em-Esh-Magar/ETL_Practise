@@ -18,12 +18,11 @@ A Python-based ETL pipeline project that extracts data from CSV, transforms it u
 
 Table: `customer_data`
 
-+--------------------+--------+------+------+-------------+
-| Field              | Type   |        Description        |
-+--------------------+--------+------+------+-------------+
-| Income_Category    | text   | Derived Income group      |
-| Spending_Category  | text   | Derived Speding group     |
-| Saving             | double | Derived saving classified |
-| Age_Category       | text   | Derived age group         |    
-| Loyalty            | text   | Classified Based on years |  
-+--------------------+--------+------+-----+-------------+
+| Column             | Type    | Description                        |
+|--------------------|---------|------------------------------------|
+| Income_Category    | TEXT    | Derived income group               |
+| Spending_Category  | TEXT    | Derived spending group             |
+| Saving             | DOUBLE  | Derived saving classification      |
+| Age_Category       | TEXT    | Derived age group                  |
+| Loyalty            | TEXT    | Classified based on customer years |
+
