@@ -18,14 +18,6 @@ A Python-based ETL pipeline project that extracts data from CSV, transforms it u
 
 Table: `customer_data`
 
-| Column          | Type    | Description                |
-|-----------------|---------|----------------------------|
-| CustomerID      | INT     | Unique customer identifier |
-| Age             | INT     | Customer age              |
-| SpendingScore   | FLOAT   | Spending score (1–100)    |
-| Age_Category    | STRING  | Derived age group         |
-
-
 +--------------------+--------+------+------+-------------+
 | Field              | Type   |        Description        |
 +--------------------+--------+------+------+-------------+
