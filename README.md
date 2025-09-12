@@ -26,3 +26,9 @@ Table: `customer_data`
 | Age_Category       | TEXT    | Derived age group                  |
 | Loyalty            | TEXT    | Classified based on customer years |
 
+## 🚧 Future Improvements
+- Add error handling for ETL failures.
+- Support cloud databases (AWS RDS, PostgreSQL).
+- Automate scheduling using Airflow.
+
+
